@@ -1,2 +1,0 @@
-pydicom>=3.0
-pynetdicom>=3.0
